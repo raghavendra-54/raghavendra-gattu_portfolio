@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Raghavendra Gattu | Java Full-Stack Developer & AI/ML Explorer</title>
-<meta name="description" content="Portfolio of Raghavendra Gattu – Aspiring Java Full-Stack Developer and AI/ML Explorer." />
+<title>Raghavendra Gattu | Software Engineer at NIKE • Software Developer • JAVA Full Stack Builder • Entrepreneur</title>
+<meta name="description" content="Raghavendra Gattu — Currently Working at NIKE as a Software Engineer, Software Developer, Freelancer, Full-Stack Builder, AI/ML Explorer and future entrepreneur." />
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -70,6 +70,7 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; font-size: 16px; }
+html, body { width: 100%; max-width: 100%; min-width: 0; }
 body {
   font-family: var(--font-main);
   background: var(--bg-primary);
@@ -285,7 +286,7 @@ section { padding: 100px 5%; min-height: 100vh; position: relative; }
 }
 @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
 .hero-bio {
-  font-size: 1rem; color: var(--text-secondary); line-height: 1.8;
+  font-size: 1rem; color: #b8b8d0; line-height: 1.8;
   max-width: 560px; margin-bottom: 40px;
 }
 .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
@@ -394,9 +395,12 @@ section { padding: 100px 5%; min-height: 100vh; position: relative; }
 .fb-text { display: flex; flex-direction: column; }
 .fb-label { font-size: 0.7rem; color: var(--text-muted); line-height: 1; }
 .fb-val { font-size: 0.9rem; font-weight: 700; color: var(--text-primary); line-height: 1.3; }
-.badge-java { top: 10%; right: -30px; }
+.badge-java { top: 5%; right: -50px; }
 .badge-ai { bottom: 25%; right: -50px; }
+.badge-content { bottom: 55%; right: -50px; }
 .badge-proj { bottom: 5%; left: -20px; }
+.badge-business { bottom: 35%; left: -20px; }
+.badge-software { bottom: 60%; left: -20px; }
 .hero-scroll-hint {
   position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center; gap: 8px;
@@ -559,6 +563,28 @@ section { padding: 100px 5%; min-height: 100vh; position: relative; }
   content: ''; position: absolute; left: 0; top: 0; bottom: 0;
   width: 2px; background: linear-gradient(to bottom, var(--purple), var(--blue), var(--pink), transparent);
 }
+
+
+.nike-logo-box {
+    width: 82px;
+    height: 82px;
+    min-width: 82px;
+    background: #fff;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 12px;
+}
+
+.exp-logo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
 .exp-item {
   position: relative; margin-bottom: 48px;
   opacity: 0; transform: translateY(30px);
@@ -892,7 +918,104 @@ footer {
 ::-webkit-scrollbar-track { background: var(--bg-primary); }
 ::-webkit-scrollbar-thumb { background: rgba(139,92,246,0.4); border-radius: 99px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--purple); }
+
+/* ════════════════════════════════════════
+   ADVANCED SKILLS SECTION
+════════════════════════════════════════ */
+#skills { position:relative; overflow:hidden; background:var(--bg-secondary); }
+.skills-aurora { position:absolute; width:620px; height:620px; right:-260px; top:40px; border-radius:50%; background:radial-gradient(circle,rgba(139,92,246,.16),rgba(59,130,246,.07) 42%,transparent 70%); filter:blur(12px); pointer-events:none; }
+.skills-intro-grid { position:relative; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:34px 0 30px; }
+.skills-highlight { display:flex; align-items:center; gap:14px; padding:20px; border:1px solid var(--border); border-radius:18px; background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); box-shadow:0 12px 35px rgba(0,0,0,.12); transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease; }
+.skills-highlight:hover { transform:translateY(-6px); border-color:var(--border-glow); box-shadow:var(--glow-purple); }
+.skills-highlight-icon { flex:0 0 46px; width:46px; height:46px; display:grid; place-items:center; border-radius:14px; background:var(--grad-1); color:#fff; box-shadow:0 8px 24px rgba(139,92,246,.25); }
+.skills-highlight strong { display:block; font-size:.92rem; margin-bottom:4px; }
+.skills-highlight span { display:block; color:var(--text-muted); font-size:.75rem; line-height:1.5; }
+.skills-category-grid { position:relative; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.skill-category { padding:25px; border:1px solid var(--border); border-radius:20px; background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012)); position:relative; overflow:hidden; transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease; }
+.skill-category::before { content:''; position:absolute; width:180px; height:180px; right:-100px; top:-100px; border-radius:50%; background:radial-gradient(circle,rgba(139,92,246,.13),transparent 70%); }
+.skill-category:hover { transform:translateY(-7px); border-color:var(--border-glow); box-shadow:0 18px 50px rgba(0,0,0,.18),var(--glow-purple); }
+.skill-category-head { display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+.skill-category-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:15px; background:rgba(139,92,246,.1); border:1px solid rgba(139,92,246,.18); font-size:1.35rem; }
+.skill-category-kicker { font-family:var(--font-mono); font-size:.64rem; letter-spacing:.12em; color:var(--purple); margin-bottom:3px; }
+.skill-category h3 { font-size:1.12rem; margin:0; }
+.skill-pills { display:flex; flex-wrap:wrap; gap:9px; }
+.skill-pills span { padding:8px 11px; border-radius:999px; border:1px solid rgba(255,255,255,.08); background:rgba(255,255,255,.035); color:var(--text-muted); font-size:.74rem; font-weight:600; transition:all .25s ease; }
+.skill-pills span:hover { color:var(--text); border-color:var(--border-glow); background:rgba(139,92,246,.1); transform:translateY(-2px); }
+.skills-footer-card { position:relative; margin-top:22px; padding:28px 32px; border-radius:20px; border:1px solid var(--border-glow); background:linear-gradient(100deg,rgba(139,92,246,.10),rgba(59,130,246,.055),rgba(236,72,153,.06)); overflow:hidden; }
+.skills-footer-card::after { content:''; position:absolute; right:-50px; top:-100px; width:240px; height:240px; border-radius:50%; border:1px solid rgba(255,255,255,.08); box-shadow:0 0 0 25px rgba(255,255,255,.015),0 0 0 50px rgba(255,255,255,.01); }
+.skills-footer-label { font-family:var(--font-mono); font-size:.68rem; letter-spacing:.16em; color:var(--purple); }
+.skills-footer-card p { margin:10px 0 0; max-width:850px; color:var(--text-muted); line-height:1.8; font-size:.95rem; }
+.skills-footer-card strong { color:var(--text); }
+@media(max-width:900px){.skills-intro-grid{grid-template-columns:1fr}.skill-category-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.skill-category{padding:20px}.skill-category-head{align-items:flex-start}.skills-footer-card{padding:22px}.skill-pills{gap:7px}.skill-pills span{font-size:.7rem;padding:7px 9px}}
+
 </style>
+
+<style>
+/* ════════════════════════════════════════
+   ADVANCED PORTFOLIO 2026 OVERRIDES
+════════════════════════════════════════ */
+.hero-video-layer{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 70% 30%,rgba(139,92,246,.16),transparent 42%),linear-gradient(135deg,#050510 0%,#080816 55%,#0d0b1e 100%)}
+.hero-video-layer video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;filter:saturate(.8) contrast(1.05) brightness(.7);transform:scale(1.04)}
+.hero-video-layer::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,16,.72) 0%,rgba(5,5,16,.48) 48%,rgba(5,5,16,.28) 100%),linear-gradient(0deg,rgba(5,5,16,.48),transparent 60%)}
+.video-note{position:absolute;left:22px;bottom:22px;z-index:3;padding:8px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(0,0,0,.28);backdrop-filter:blur(14px);font-size:.7rem;color:rgba(255,255,255,.68);font-family:var(--font-mono)}
+.hero-inner{position:relative;z-index:2}
+.hero-image-wrap{display:flex!important;position:relative;min-height:520px}
+.hero-avatar-placeholder{display:none}
+.hero-img{display:block!important;opacity:1!important;visibility:visible!important;width:min(390px,72vw);height:min(390px,72vw);object-fit:cover;border-radius:50%;position:relative;z-index:3;border:4px solid rgba(255,255,255,.12);box-shadow:0 0 0 12px rgba(139,92,246,.05),0 0 90px rgba(139,92,246,.38),0 30px 80px rgba(0,0,0,.5)}
+.hero-image-ring{z-index:1}.hero-image-ring2{z-index:0}.hero-image-glow{z-index:0}
+.hero-image-wrap::before{content:'';position:absolute;width:470px;height:470px;border-radius:50%;border:1px dashed rgba(139,92,246,.25);animation:spinSlow 18s linear infinite;z-index:1}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.hero-badge{backdrop-filter:blur(14px)}
+.hero-name{letter-spacing:-.04em;text-shadow:0 12px 50px rgba(139,92,246,.16)}
+.hero-bio strong{color:var(--text-primary)}
+.current-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:999px;background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.28);color:#34d399;font:700 .68rem var(--font-mono);letter-spacing:.06em}
+.current-pill i{font-size:.48rem;animation:pulseDot 1.5s infinite}
+@keyframes pulseDot{50%{opacity:.3;transform:scale(.65)}}
+.exp-item.current .exp-card{border-color:rgba(16,185,129,.28);box-shadow:0 18px 70px rgba(16,185,129,.08)}
+.exp-card .exp-brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.exp-logo{width:58px;height:42px;object-fit:contain;filter:brightness(0) invert(1);opacity:.96;background:#fff;border-radius:10px;padding:8px}
+.exp-card.featured::after{content:'CURRENT ROLE';position:absolute;top:18px;right:18px;padding:6px 9px;border-radius:999px;background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.25);color:#34d399;font:700 .62rem var(--font-mono);letter-spacing:.06em}
+.exp-kicker{font:700 .7rem var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.exp-title{font-size:1.22rem}
+.exp-desc{font-size:.93rem}
+.exp-impact{margin:0 0 17px;padding:14px 16px;border-left:2px solid var(--purple);border-radius:0 12px 12px 0;background:rgba(139,92,246,.05);color:var(--text-primary);font-size:.88rem;line-height:1.65}
+.section-bridge{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;max-width:1100px;margin:0 auto 48px;padding:22px 24px;border:1px solid var(--border);border-radius:20px;background:linear-gradient(135deg,rgba(139,92,246,.07),rgba(34,211,238,.04));box-shadow:var(--shadow-card)}
+.section-bridge strong{display:block;font-size:1.02rem;margin-bottom:5px}.section-bridge span{color:var(--text-secondary);font-size:.86rem;line-height:1.6}.bridge-number{font:800 2.2rem var(--font-mono);background:var(--grad-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-card.featured-project{border-color:rgba(139,92,246,.35);box-shadow:0 16px 70px rgba(139,92,246,.10)}
+.project-card.featured-project::before{content:'FEATURED';position:absolute;top:14px;right:14px;z-index:4;padding:6px 9px;border-radius:999px;background:rgba(139,92,246,.14);border:1px solid rgba(139,92,246,.28);color:#c4b5fd;font:700 .62rem var(--font-mono);letter-spacing:.08em}
+.project-thumb{height:210px}
+.project-thumb .thumb-mini{position:absolute;left:18px;top:18px;padding:6px 9px;border-radius:999px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12);color:#fff;font:700 .64rem var(--font-mono);z-index:2}
+.project-number{position:absolute;left:18px;bottom:14px;color:rgba(255,255,255,.42);font:800 2.2rem var(--font-mono);z-index:2}
+.content-section{position:relative;overflow:hidden}
+.creator-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1100px;margin:0 auto}
+.creator-card{position:relative;overflow:hidden;min-height:270px;padding:30px;border-radius:24px;border:1px solid var(--border);background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));box-shadow:var(--shadow-card);transition:var(--transition)}
+.creator-card:hover{transform:translateY(-7px);border-color:var(--border-glow);box-shadow:0 24px 70px rgba(0,0,0,.4),var(--glow-purple)}
+.creator-card::before{content:'';position:absolute;width:220px;height:220px;border-radius:50%;right:-80px;top:-90px;background:rgba(139,92,246,.12);filter:blur(20px)}
+.creator-icon{width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;background:var(--grad-1);margin-bottom:22px;box-shadow:0 12px 35px rgba(139,92,246,.22)}
+.creator-card h3{font-size:1.35rem;margin-bottom:10px}.creator-card p{color:var(--text-secondary);line-height:1.7;font-size:.92rem;max-width:520px}
+.creator-meta{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.creator-meta span{padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--border);font-size:.7rem;color:var(--text-secondary)}
+.creator-actions{display:flex;gap:10px;flex-wrap:wrap}.creator-actions a{padding:10px 14px;border-radius:10px;border:1px solid var(--border);font-size:.8rem;font-weight:700;transition:var(--transition)}.creator-actions a:hover{border-color:var(--purple);color:var(--purple);transform:translateY(-2px)}
+.vision-shell{max-width:1120px;margin:0 auto}.vision-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:32px}.vision-step{position:relative;padding:20px 16px;min-height:190px;border:1px solid var(--border);border-radius:18px;background:var(--bg-card);transition:var(--transition);overflow:hidden}.vision-step:hover{transform:translateY(-6px);border-color:var(--border-glow);box-shadow:var(--glow-purple)}.vision-step::after{content:'';position:absolute;inset:auto -30px -50px auto;width:130px;height:130px;border-radius:50%;background:rgba(34,211,238,.06);filter:blur(16px)}.vision-no{font:800 .7rem var(--font-mono);color:var(--purple);margin-bottom:18px}.vision-step h3{font-size:1rem;line-height:1.35;margin-bottom:10px}.vision-step p{font-size:.78rem;line-height:1.6;color:var(--text-secondary)}
+.vision-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px 0 0}.vision-flow span{padding:10px 13px;border-radius:999px;background:rgba(139,92,246,.07);border:1px solid rgba(139,92,246,.18);font:700 .68rem var(--font-mono);color:var(--text-secondary)}.vision-flow i{color:var(--purple);font-size:.7rem}
+.vision-quote{margin-top:36px;text-align:center;padding:28px;border-radius:22px;border:1px solid var(--border);background:linear-gradient(135deg,rgba(139,92,246,.09),rgba(59,130,246,.05));font-size:1.05rem;line-height:1.7}.vision-quote strong{background:var(--grad-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+@media(max-width:1024px){.hero-inner{grid-template-columns:1fr;}.hero-image-wrap{min-height:430px;margin-top:12px}.hero-img{width:320px;height:320px}.hero-image-wrap::before{width:380px;height:380px}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vision-grid{grid-template-columns:repeat(2,1fr)}.vision-step:last-child{grid-column:1/-1}.creator-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){body{cursor:auto}.hero-video-layer video{opacity:.18}.hero-video-layer::after{background:linear-gradient(180deg,rgba(5,5,16,.88),rgba(5,5,16,.68) 55%,rgba(5,5,16,.96));}.hero-image-wrap{min-height:390px;display:flex!important;margin-top:8px}.hero-img{width:250px;height:250px}.hero-image-wrap::before{width:300px;height:300px}.hero-image-wrap::after{right:50%;transform:translateX(50%);bottom:0;font-size:.55rem}.floating-badge{transform:scale(.82)}.badge-java{left:2%!important}.badge-ai{right:2%!important}.badge-proj{bottom:2%!important;right:50%!important;transform:translateX(50%) scale(.82)!important}.section-bridge{grid-template-columns:1fr;text-align:center}.projects-grid,.creator-grid{grid-template-columns:1fr}.vision-grid{grid-template-columns:1fr}.vision-step:last-child{grid-column:auto}.exp-timeline{padding-left:24px}.exp-dot{left:-30px}.exp-card{padding:22px}.exp-card.featured::after{position:static;display:inline-flex;margin-top:15px}.exp-logo{width:54px}.video-note{display:none}}
+@media(max-width:480px){.hero-img{width:205px;height:205px}.hero-image-wrap{min-height:315px}.hero-image-wrap::before{width:245px;height:245px}.floating-badge{display:none}.hero-name{font-size:clamp(3rem,16vw,4.4rem)!important}.hero-bio{font-size:.88rem!important}.hero-ctas{width:100%}.hero-ctas a{width:100%;max-width:300px}.creator-card{padding:24px}.vision-step{min-height:auto}.vision-flow{gap:7px}.vision-flow i{display:none}}
+
+/* HERO VISION + MOBILE HARDENING */
+.hero-vision-strip{display:flex;flex-wrap:wrap;gap:9px;margin:-18px 0 30px;max-width:720px}
+.hero-vision-strip span{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:999px;border:1px solid rgba(139,92,246,.25);background:rgba(10,10,28,.58);backdrop-filter:blur(12px);color:#c9c9df;font-size:.72rem;font-weight:600}
+.hero-vision-strip i{color:#9d7bff}
+.hero-content{min-width:0;width:100%}
+@media(max-width:1024px){html,body{width:100%;max-width:100%;min-width:0}.hero-inner{width:100%;max-width:100%;grid-template-columns:minmax(0,1fr);}.hero-content{max-width:760px;margin-inline:auto}.hero-image-wrap{width:100%;max-width:100%;overflow:visible}.hero-vision-strip{justify-content:center;margin-left:auto;margin-right:auto}}
+@media(max-width:768px){#hero{width:100%;max-width:100%;padding-left:5%;padding-right:5%;overflow:hidden}.hero-inner{gap:24px}.hero-name{font-size:clamp(2.8rem,14vw,4.6rem)}.hero-bio{font-size:.94rem;line-height:1.72;color:#bdbdd5}.hero-vision-strip{gap:7px;margin-top:-12px;margin-bottom:26px}.hero-vision-strip span{font-size:.66rem;padding:7px 9px}.hero-video-layer video{opacity:.13}.hero-video-layer::after{background:linear-gradient(180deg,rgba(5,5,16,.62),rgba(5,5,16,.40) 48%,rgba(5,5,16,.76) 100%)}}
+@media(max-width:480px){.hero-content{width:100%}.hero-greeting{font-size:.95rem}.hero-title-wrap{font-size:1rem;gap:6px;margin-bottom:20px}.hero-bio{font-size:.86rem;line-height:1.68}.hero-vision-strip{flex-direction:column;align-items:center}.hero-vision-strip span{width:fit-content;max-width:100%;text-align:center}.hero-ctas{margin-bottom:30px}.hero-socials{gap:10px}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hero-video-layer video{display:none}}
+</style>
+
 </head>
 <body>
 
@@ -921,6 +1044,8 @@ footer {
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#creator">Content</a></li>
+    <li><a href="#vision">Vision</a></li>
     <li><a href="#certifications">Certs</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -939,90 +1064,60 @@ footer {
   <a href="#skills">Skills</a>
   <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
+  <a href="#creator">Content</a>
+  <a href="#vision">Vision</a>
   <a href="#certifications">Certifications</a>
   <a href="#contact">Contact</a>
 </div>
 
 <!-- ═══ HERO ═══ -->
 <section id="hero">
+  <div class="hero-video-layer" aria-hidden="true">
+    <video id="intro-video" autoplay muted loop playsinline preload="metadata" poster="profile.png">
+      <!-- Put your personal intro video in this folder with this exact filename. -->
+      <source src="intro" type="video/mp4" />
+    </video>
+    <div class="video-note">AUTOPLAY • MUTED • RESPONSIVE</div>
+  </div>
   <canvas id="particles-canvas"></canvas>
   <div class="orb-purple bg-orb" style="width:600px;height:600px;top:-200px;left:-200px;"></div>
   <div class="orb-blue bg-orb" style="width:400px;height:400px;bottom:-100px;right:10%;"></div>
 
   <div class="hero-inner">
     <div class="hero-content">
-      <div class="hero-badge">
-        <span class="hero-badge-dot"></span>
-        Available for Opportunities
-      </div>
-      <div class="hero-greeting">
-        <span class="wave">👋</span> Hello, I'm
-      </div>
+      <div class="hero-badge"><span class="hero-badge-dot"></span> Building software. Creating opportunities.</div>
+      <div class="hero-greeting"><span class="wave">👋</span> Hello, I'm</div>
       <h1 class="hero-name" id="hero-name">Raghavendra<br/>Gattu</h1>
-      <div class="hero-title-wrap">
-        <span class="hero-title-static">I'm a&nbsp;</span>
-        <span id="typed-text"></span><span class="cursor-blink"></span>
-      </div>
+      <div class="hero-title-wrap"><span class="hero-title-static">I'm a&nbsp;</span><span id="typed-text"></span><span class="cursor-blink"></span></div>
       <p class="hero-bio">
-        Recent Computer Science Engineering graduate with a strong foundation in Java Full Stack and AI/ML.
-        Passionate about transforming innovative ideas into real-world applications using clean, scalable code.
-        A problem-solver, continuous learner, and eager contributor to impactful projects.
+        Currently working at <strong>NIKE as a Software Engineer Apprentice on a 12-month contract</strong>, building my professional foundation through real-world software development. Beyond my current role, I am shaping a <strong>5-year vision</strong> to build my own software products and businesses — combining technology, e-commerce, marketing and digital opportunities to create products that solve real problems and generate sustainable value.
       </p>
+      <div class="hero-vision-strip">
+        <span><i class="fas fa-building"></i> Building my own business</span>
+        <span><i class="fas fa-code"></i> Software products</span>
+        <span><i class="fas fa-chart-line"></i> Marketing • Growth • Earnings</span>
+      </div>
       <div class="hero-ctas">
-        <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
-        <a href="#contact" class="btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
+        <a href="#experience" class="btn-primary"><i class="fas fa-briefcase"></i> Explore My Journey</a>
+        <a href="#projects" class="btn-secondary"><i class="fas fa-code"></i> View Projects</a>
       </div>
       <div class="hero-socials">
-        <a href="https://github.com/gattu-raghavendra" target="_blank" class="social-link" aria-label="GitHub">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://linkedin.com/in/raghavendra-gattu-2a270929a" target="_blank" class="social-link" aria-label="LinkedIn">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
-        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/raghavendra-54" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/raghavendra-gattu-2a270929a" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#creator" class="social-link" aria-label="Content"><i class="fas fa-play"></i></a>
       </div>
     </div>
 
     <div class="hero-image-wrap">
-      <div class="hero-image-ring2"></div>
-      <div class="hero-image-ring"></div>
-      <div class="hero-image-glow"></div>
-      <div class="hero-avatar-placeholder">
-        <div class="avatar-initials">RG</div>
-        <div class="avatar-hint">Raghavendra Gattu</div>
-      </div>
-      <!-- Uncomment below and replace with your actual photo if desired -->
+      <div class="hero-image-ring2"></div><div class="hero-image-ring"></div><div class="hero-image-glow"></div>
       <img src="profile.png" alt="Raghavendra Gattu" class="hero-img" />
-
-      <div class="floating-badge badge-java">
-        <div class="fb-icon">☕</div>
-        <div class="fb-text">
-          <span class="fb-label">Main Stack</span>
-          <span class="fb-val">Java Full-Stack</span>
-        </div>
-      </div>
-      <div class="floating-badge badge-ai">
-        <div class="fb-icon">🤖</div>
-        <div class="fb-text">
-          <span class="fb-label">Exploring</span>
-          <span class="fb-val">AI / ML</span>
-        </div>
-      </div>
-      <div class="floating-badge badge-proj">
-        <div class="fb-icon">🚀</div>
-        <div class="fb-text">
-          <span class="fb-label">Built</span>
-          <span class="fb-val">5+ Projects</span>
-        </div>
-      </div>
+      <div class="floating-badge badge-software"><div class="fb-icon">☕</div><div class="fb-text"><span class="fb-label">Core</span><span class="fb-val">Full Stack-JAVA</span></div></div>
+      <div class="floating-badge badge-java"><div class="fb-icon">🏢💻</div><div class="fb-text"><span class="fb-label">Currently Working</span><span class="fb-val">Software Engineer, NIKE</span></div></div>
+      <div class="floating-badge badge-business"><div class="fb-icon">🏢💼</div><div class="fb-text"><span class="fb-label">Business Entrepreneur</span><span class="fb-val">Business Entrepreneur</span></div></div>
+      <div class="floating-badge badge-content"><div class="fb-icon">📸▶️</div><div class="fb-text"><span class="fb-label">Content Creator</span><span class="fb-val">Knowledge_transferbyGattu</span></div></div>
+      <div class="floating-badge badge-ai"><div class="fb-icon">🤖</div><div class="fb-text"><span class="fb-label">Exploring</span><span class="fb-val">AI / ML</span></div></div>
+      <div class="floating-badge badge-proj"><div class="fb-icon">🚀</div><div class="fb-text"><span class="fb-label">Builder Mindset</span><span class="fb-val">Idea → Product → Deployment</span></div></div>
     </div>
-  </div>
-
-  <div class="hero-scroll-hint">
-    <div class="scroll-line"></div>
-    Scroll Down
   </div>
 </section>
 
@@ -1032,33 +1127,42 @@ footer {
   <div class="section-badge fade-up"><i class="fas fa-user-astronaut"></i>&nbsp; About Me</div>
   <div class="about-grid">
     <div class="about-text fade-left">
-      <h2 class="section-title">Crafting Code.<br/><span>Shaping the Future.</span></h2>
+      <h2 class="section-title">From Curiosity to <span>Creating Real Products.</span></h2>
       <p>
-        I come from a background shaped by dedication and perseverance. Growing up with a deep curiosity
-        for technology, I channeled that passion into Computer Science Engineering — graduating with a
-        strong academic record and hands-on project experience.
+        My journey into technology started with curiosity, but it grew through persistence, self-learning,
+        and the decision to keep building even when the path was uncertain. I chose Computer Science Engineering
+        and gradually transformed my interest in software into hands-on development experience — learning by
+        designing, coding, debugging, deploying, and improving real applications.
       </p>
       <p>
-        My journey in software development has been driven by one goal: building meaningful, real-world
-        applications that solve actual problems. I specialize in Java Full-Stack development and am
-        continuously exploring the exciting frontiers of Artificial Intelligence and Machine Learning.
+        I specialize in Java Full-Stack development, with experience across Java, Spring Boot, React, databases,
+        REST APIs, cloud deployment, AI/ML, and data analytics. My projects are strongly connected to real-world
+        problems rather than being built only for demonstration. From AI-based measurement and analytics projects
+        to e-commerce platforms, I enjoy taking an idea from <strong>concept → architecture → development → deployment</strong>.
       </p>
       <p>
-        Beyond the code, I'm a team player who believes great products come from collaboration,
-        clear communication, and an unwavering commitment to quality. I'm actively seeking opportunities
-        where I can contribute, grow, and make an impact.
+        One of the most meaningful chapters of my journey was the period when I was unemployed for 14 months.
+        Instead of treating that time as a pause, I used it to build. I independently designed and developed
+        <strong>ShivaRudra Silk Sarees</strong> for my mother's saree business and pushed the application toward
+        production level. That experience strengthened my confidence, problem-solving ability, project ownership,
+        and belief that software can create opportunities for real businesses.
+      </p>
+      <p>
+        Today, my journey continues through professional software development, freelance assignments, independent
+        product building, and technical content creation. My long-term goal is to combine technology, business,
+        education, and entrepreneurship to build products that create measurable value for people and businesses.
       </p>
       <div class="about-stats">
         <div class="stat-card fade-up">
-          <div class="stat-num">5+</div>
+          <div class="stat-num">9+</div>
           <div class="stat-label">Projects Built</div>
         </div>
         <div class="stat-card fade-up" style="transition-delay:0.1s">
           <div class="stat-num">7.5</div>
-          <div class="stat-label">CGPA Score</div>
+          <div class="stat-label">B.Tech CGPA</div>
         </div>
         <div class="stat-card fade-up" style="transition-delay:0.2s">
-          <div class="stat-num">8+</div>
+          <div class="stat-num">12+</div>
           <div class="stat-label">Certifications</div>
         </div>
       </div>
@@ -1066,7 +1170,7 @@ footer {
 
     <div class="fade-right">
       <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:32px;color:var(--text-secondary)">
-        <i class="fas fa-graduation-cap" style="color:var(--purple);margin-right:8px"></i>Education
+        <i class="fas fa-graduation-cap" style="color:var(--purple);margin-right:8px"></i> Education &amp; Foundation
       </h3>
       <div class="timeline">
         <div class="tl-item">
@@ -1109,196 +1213,163 @@ footer {
           </div>
         </div>
       </div>
+
+      <div style="margin-top:28px;padding:20px;border:1px solid var(--border);border-radius:18px;background:var(--bg-card);box-shadow:var(--shadow);" class="fade-up">
+        <div style="font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);font-weight:800;margin-bottom:8px;">The mindset behind the journey</div>
+        <div style="font-size:1rem;line-height:1.7;color:var(--text-secondary);">Learn deeply. Build independently. Solve real problems. Share what I learn. Keep moving forward.</div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ═══ SKILLS ═══ -->
 <section id="skills">
-  <div class="section-badge fade-up"><i class="fas fa-code"></i>&nbsp; Technical Arsenal</div>
-  <h2 class="section-title fade-up">Skills & <span>Expertise</span></h2>
-  <p class="section-sub fade-up">Technologies I work with and the proficiency I've developed through hands-on projects.</p>
+  <div class="skills-aurora"></div>
+  <div class="section-badge fade-up"><i class="fas fa-layer-group"></i>&nbsp; Skills &amp; Technology Stack</div>
+  <h2 class="section-title fade-up">The Tools I Use to <span>Build &amp; Ship</span></h2>
+  <p class="section-sub fade-up">A practical technology stack built through projects, freelance assignments, deployment experience and real-world software development — from writing code to taking applications toward production.</p>
 
-  <div class="skills-grid">
-    <div class="fade-left">
-      <div class="skills-group-title"><i class="fas fa-laptop-code" style="color:var(--purple)"></i>&nbsp; Technical Skills</div>
-      <div class="skill-bar-item">
-        <div class="skill-bar-header">
-          <div class="skill-bar-name"><span class="skill-icon">☕</span> Full Stack Java</div>
-          <div class="skill-pct">95%</div>
-        </div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
-      </div>
-      <div class="skill-bar-item">
-        <div class="skill-bar-header">
-          <div class="skill-bar-name"><span class="skill-icon">♨️</span> Core Java</div>
-          <div class="skill-pct">95%</div>
-        </div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
-      </div>
-      <div class="skill-bar-item">
-        <div class="skill-bar-header">
-          <div class="skill-bar-name"><span class="skill-icon">🌐</span> Web Technologies (HTML/CSS/JS)</div>
-          <div class="skill-pct">90%</div>
-        </div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
-      </div>
-      <div class="skill-bar-item">
-        <div class="skill-bar-header">
-          <div class="skill-bar-name"><span class="skill-icon">🗃️</span> SQL</div>
-          <div class="skill-pct">100%</div>
-        </div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100" style="background:var(--grad-3)"></div></div>
-      </div>
-      <div class="skill-bar-item">
-        <div class="skill-bar-header">
-          <div class="skill-bar-name"><span class="skill-icon">🎨</span> UI/UX Design</div>
-          <div class="skill-pct">100%</div>
-        </div>
-        <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100" style="background:var(--grad-2)"></div></div>
-      </div>
+  <div class="skills-intro-grid">
+    <div class="skills-highlight fade-up">
+      <div class="skills-highlight-icon"><i class="fas fa-code"></i></div>
+      <div><strong>Full-Stack Development</strong><span>Frontend + Backend + APIs + Databases</span></div>
     </div>
-
-    <div class="fade-right">
-      <div class="skills-group-title"><i class="fas fa-brain" style="color:var(--pink)"></i>&nbsp; Soft Skills</div>
-      <div class="soft-skill-grid">
-        <div class="soft-skill-card">
-          <div class="soft-icon">🧩</div>
-          <div class="soft-name">Problem Solving</div>
-          <div class="soft-pct">95%</div>
-        </div>
-        <div class="soft-skill-card">
-          <div class="soft-icon">🗣️</div>
-          <div class="soft-name">Communication</div>
-          <div class="soft-pct">100%</div>
-        </div>
-        <div class="soft-skill-card">
-          <div class="soft-icon">🤝</div>
-          <div class="soft-name">Teamwork</div>
-          <div class="soft-pct">100%</div>
-        </div>
-        <div class="soft-skill-card">
-          <div class="soft-icon">⏰</div>
-          <div class="soft-name">Time Management</div>
-          <div class="soft-pct">100%</div>
-        </div>
-        <div class="soft-skill-card">
-          <div class="soft-icon">⚡</div>
-          <div class="soft-name">Quick Learner</div>
-          <div class="soft-pct">90%</div>
-        </div>
-        <div class="soft-skill-card">
-          <div class="soft-icon">💡</div>
-          <div class="soft-name">Innovation</div>
-          <div class="soft-pct">92%</div>
-        </div>
-      </div>
-
-      <div style="margin-top:36px">
-        <div class="skills-group-title" style="margin-bottom:16px"><i class="fas fa-tools" style="color:var(--cyan)"></i>&nbsp; Technologies</div>
-        <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <span class="proj-tag tag-java">Spring Boot</span>
-          <span class="proj-tag tag-java">Hibernate</span>
-          <span class="proj-tag tag-web">React</span>
-          <span class="proj-tag tag-web">REST APIs</span>
-          <span class="proj-tag tag-ai">Python</span>
-          <span class="proj-tag tag-ai">TensorFlow</span>
-          <span class="proj-tag tag-ml">OpenCV</span>
-          <span class="proj-tag tag-ml">Scikit-learn</span>
-          <span class="proj-tag tag-web">MySQL</span>
-          <span class="proj-tag tag-web">Git/GitHub</span>
-          <span class="proj-tag tag-java">Maven</span>
-          <span class="proj-tag tag-web">Postman</span>
-        </div>
-      </div>
+    <div class="skills-highlight fade-up">
+      <div class="skills-highlight-icon"><i class="fas fa-cloud-arrow-up"></i></div>
+      <div><strong>Deployment &amp; Hosting</strong><span>AWS EC2 + Vercel + Netlify + Railway</span></div>
     </div>
+    <div class="skills-highlight fade-up">
+      <div class="skills-highlight-icon"><i class="fas fa-chart-line"></i></div>
+      <div><strong>Data &amp; AI</strong><span>Power BI + Python + AI/ML + Analytics</span></div>
+    </div>
+  </div>
+
+  <div class="skills-category-grid">
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">☕</span><div><div class="skill-category-kicker">01 / CODE</div><h3>Programming &amp; Frontend</h3></div></div>
+      <div class="skill-pills"><span>Java</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>HTML5</span><span>CSS3</span><span>XML</span><span>React.js</span><span>Tailwind CSS</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">🌱</span><div><div class="skill-category-kicker">02 / BACKEND</div><h3>Backend &amp; Frameworks</h3></div></div>
+      <div class="skill-pills"><span>Spring Boot</span><span>Spring Data JPA</span><span>Hibernate</span><span>REST APIs</span><span>CRUD</span><span>Maven</span><span>API Integration</span><span>Authentication</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">🗄️</span><div><div class="skill-category-kicker">03 / DATA</div><h3>Databases &amp; Persistence</h3></div></div>
+      <div class="skill-pills"><span>MySQL</span><span>PostgreSQL</span><span>Oracle Database</span><span>H2 Database</span><span>SQL Queries</span><span>Database Design</span><span>JPA / ORM</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">☁️</span><div><div class="skill-category-kicker">04 / SHIP</div><h3>Cloud, Hosting &amp; Deployment</h3></div></div>
+      <div class="skill-pills"><span>AWS</span><span>AWS EC2</span><span>Vercel</span><span>Netlify</span><span>Railway</span><span>GitHub</span><span>Git</span><span>Production Deployment</span><span>Domain &amp; Hosting</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">📊</span><div><div class="skill-category-kicker">05 / INSIGHT</div><h3>Data &amp; Analytics</h3></div></div>
+      <div class="skill-pills"><span>Power BI</span><span>Python Data Analysis</span><span>Pandas</span><span>NumPy</span><span>Data Visualization</span><span>Data Cleaning</span><span>Customer Segmentation</span><span>Business Analytics</span><span>DAX</span><span>Power Query</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">🤖</span><div><div class="skill-category-kicker">06 / EXPLORE</div><h3>AI, ML &amp; Computer Vision</h3></div></div>
+      <div class="skill-pills"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Computer Vision</span><span>MediaPipe</span><span>AI Applications</span><span>Pose Processing</span><span>AI-assisted Development</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">🛠️</span><div><div class="skill-category-kicker">07 / WORKFLOW</div><h3>Tools &amp; Engineering</h3></div></div>
+      <div class="skill-pills"><span>VS Code</span><span>IntelliJ IDEA</span><span>Eclipse</span><span>Postman</span><span>GitHub</span><span>Maven</span><span>Chrome DevTools</span><span>Responsive UI/UX</span><span>Project Architecture</span></div>
+    </article>
+
+    <article class="skill-category fade-up">
+      <div class="skill-category-head"><span class="skill-category-icon">🚀</span><div><div class="skill-category-kicker">08 / BUILD</div><h3>Software &amp; Business Skills</h3></div></div>
+      <div class="skill-pills"><span>Full-Stack Development</span><span>Problem Solving</span><span>Requirement Analysis</span><span>Project Management</span><span>Business Analysis</span><span>Freelance Development</span><span>Product Thinking</span><span>E-Commerce</span><span>Entrepreneurship</span><span>Content Creation</span></div>
+    </article>
+  </div>
+
+  <div class="skills-footer-card fade-up">
+    <span class="skills-footer-label">MY BUILDING PHILOSOPHY</span>
+    <p>Learn the technology. Understand the problem. <strong>Build the product.</strong> Deploy it. Improve it. And create something that has real-world value.</p>
   </div>
 </section>
 
 <!-- ═══ EXPERIENCE ═══ -->
 <section id="experience">
-  <div class="orb-pink bg-orb" style="width:400px;height:400px;top:0;left:-100px;"></div>
-  <div class="section-badge fade-up"><i class="fas fa-briefcase"></i>&nbsp; Journey</div>
-  <h2 class="section-title fade-up">My Learning <span>Experience</span></h2>
-  <p class="section-sub fade-up">A timeline of my technical growth, real-world project development, and continuous skill-building journey.</p>
+  <div class="orb-pink bg-orb" style="width:420px;height:420px;top:0;left:-120px;"></div>
+  <div class="section-badge fade-up"><i class="fas fa-briefcase"></i>&nbsp; Professional Journey</div>
+  <h2 class="section-title fade-up">Experience & <span>Real-World Work</span></h2>
+  <p class="section-sub fade-up">From a current software-development role to freelance assignments and building a production-level family business platform — every chapter has been about learning by building.</p>
 
   <div class="exp-timeline">
-    <div class="exp-item">
-      <div class="exp-dot" style="background:var(--grad-1)"></div>
-      <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Java Full-Stack Development</div>
-            <div class="exp-org">Self-Directed Learning + Academic Projects</div>
-          </div>
-          <div class="exp-period">2021 – 2025</div>
-        </div>
-        <div class="exp-desc">
-          Mastered Java Full-Stack development across 4 years — from Core Java fundamentals to building production-grade applications with Spring Boot and Hibernate. Built multiple end-to-end applications with RESTful APIs, database integration, and responsive frontends.
-        </div>
-        <div class="exp-tags">
-          <span class="exp-tag">Java</span><span class="exp-tag">Spring Boot</span>
-          <span class="exp-tag">Hibernate</span><span class="exp-tag">REST APIs</span>
-          <span class="exp-tag">MySQL</span>
-        </div>
+    <div class="exp-item current">
+      <div class="exp-dot" style="background:linear-gradient(135deg,#111,#777)"></div>
+      <div class="exp-card featured">
+
+
+
+        <div class="exp-brand">
+    <div class="nike-logo-box">
+        <img
+            src="./nike-logo.jpg"
+            class="nike-logo"
+            alt="NIKE"
+        >
+    </div>
+
+    <div class="exp-brand-info">
+        <div class="exp-kicker">Software Engineering • Apprenticeship</div>
+        <div class="exp-title">Software Engineer Apprenticeship</div>
+        <div class="exp-org">NIKE</div>
+    </div>
+</div>
+
+
+
+        <div class="exp-header"><div class="current-pill"><i class="fas fa-circle"></i> CURRENTLY WORKING</div><div class="exp-period">12 Months Contract</div></div>
+        <div class="exp-desc">Currently working as a Software Engineer Apprentice at NIKE on a 12-month contract, contributing to software development in a professional engineering environment. This role represents the transition from project-based learning into a professional engineering environment — applying structured development practices, collaboration, problem solving and continuous learning.</div>
+        <div class="exp-impact">A major milestone in my journey: <strong>learning how professional teams build, maintain and improve software while continuing to grow as an engineer.</strong></div>
+        <div class="exp-tags"><span class="exp-tag">Software Development</span><span class="exp-tag">Java</span><span class="exp-tag">Engineering</span><span class="exp-tag">Collaboration</span><span class="exp-tag">Problem Solving</span></div>
       </div>
     </div>
+
     <div class="exp-item">
       <div class="exp-dot" style="background:var(--grad-2)"></div>
       <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">AI & Machine Learning Exploration</div>
-            <div class="exp-org">Research Projects + Online Certifications</div>
-          </div>
-          <div class="exp-period">2023 – 2025</div>
-        </div>
-        <div class="exp-desc">
-          Dove deep into AI/ML domains — from computer vision and satellite data processing to recommendation systems. Applied real ML models in production-level projects, including AQI downscaling and body measurement estimation using OpenCV.
-        </div>
-        <div class="exp-tags">
-          <span class="exp-tag">Python</span><span class="exp-tag">TensorFlow</span>
-          <span class="exp-tag">OpenCV</span><span class="exp-tag">Scikit-learn</span>
-          <span class="exp-tag">Computer Vision</span>
-        </div>
+        <div class="exp-kicker">Freelance / Technical Assignment</div>
+        <div class="exp-header"><div><div class="exp-title">Smart Bookmark Application</div><div class="exp-org">Abstrabit Company Assignment</div></div><div class="exp-period">Freelance</div></div>
+        <div class="exp-desc">Built a smart bookmarking experience as a technical assignment, focusing on a clean product workflow, secure user-specific data, modern UI and practical full-stack development. The project strengthened my ability to learn unfamiliar tools quickly and convert a specification into a working application.</div>
+        <div class="exp-tags"><span class="exp-tag">Full-Stack</span><span class="exp-tag">Authentication</span><span class="exp-tag">Database</span><span class="exp-tag">Responsive UI</span></div>
       </div>
     </div>
+
     <div class="exp-item">
       <div class="exp-dot" style="background:var(--grad-3)"></div>
       <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Android Developer Virtual Internship</div>
-            <div class="exp-org">AICTE + Google (Virtual)</div>
-          </div>
-          <div class="exp-period">2023</div>
-        </div>
-        <div class="exp-desc">
-          Completed a structured virtual internship program on Android development under AICTE & Google collaboration. Gained hands-on experience with Android Studio, Kotlin fundamentals, and mobile UX principles.
-        </div>
-        <div class="exp-tags">
-          <span class="exp-tag">Android</span><span class="exp-tag">Kotlin</span>
-          <span class="exp-tag">AICTE</span><span class="exp-tag">Google</span>
-        </div>
+        <div class="exp-kicker">Freelance / Data Assignment</div>
+        <div class="exp-header"><div><div class="exp-title">Data Analyst Assignment</div><div class="exp-org">Black Coffer Company Assignment</div></div><div class="exp-period">Freelance</div></div>
+        <div class="exp-desc">Completed a data-analysis focused assignment involving data preparation, analysis and extracting meaningful insights from business-oriented datasets. The experience strengthened my analytical thinking and my ability to turn raw data into decision-ready information.</div>
+        <div class="exp-tags"><span class="exp-tag">Python</span><span class="exp-tag">Data Analysis</span><span class="exp-tag">Visualization</span><span class="exp-tag">Business Insights</span></div>
       </div>
     </div>
+
     <div class="exp-item">
-      <div class="exp-dot" style="background:linear-gradient(135deg,#10b981,#22d3ee)"></div>
+      <div class="exp-dot" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"></div>
       <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Real-World Projects Development</div>
-            <div class="exp-org">Independent & Academic Work</div>
-          </div>
-          <div class="exp-period">2022 – 2025</div>
-        </div>
-        <div class="exp-desc">
-          Designed and deployed 5+ real-world projects spanning AI/ML, Java backend, and full-stack web development. Each project solved an actual problem — from satellite AQI enhancement to intelligent e-commerce platforms — demonstrating end-to-end engineering capability.
-        </div>
-        <div class="exp-tags">
-          <span class="exp-tag">5+ Projects</span><span class="exp-tag">Full-Stack</span>
-          <span class="exp-tag">AI/ML</span><span class="exp-tag">System Design</span>
-        </div>
+        <div class="exp-kicker">Freelance / Software Assignment</div>
+        <div class="exp-header"><div><div class="exp-title">Team Task Manager Application</div><div class="exp-org">TQL Software Solutions Assignment</div></div><div class="exp-period">Freelance</div></div>
+        <div class="exp-desc">Developed a team task-management concept focused on organizing work, tracking tasks and making team workflows easier to manage. The assignment gave me practical exposure to translating a business workflow into a usable software product.</div>
+        <div class="exp-tags"><span class="exp-tag">Task Management</span><span class="exp-tag">Full-Stack</span><span class="exp-tag">CRUD</span><span class="exp-tag">Team Workflow</span></div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-dot" style="background:linear-gradient(135deg,#8b5cf6,#22d3ee)"></div>
+      <div class="exp-card">
+        <div class="exp-kicker">Independent Builder • Personal Business</div>
+        <div class="exp-header"><div><div class="exp-title">ShivaRudra Silk Sarees — E-Commerce Application</div><div class="exp-org">Built independently for my mother's sarees business</div></div><div class="exp-period">Independent</div></div>
+        <div class="exp-desc">During a 14-month period of unemployment, I chose to keep building. I independently designed and developed a real-world e-commerce application for my mother's sarees business — taking the idea from business requirement and UI design through backend development, database integration, product management, deployment and production-level implementation.</div>
+        <div class="exp-impact">This project became more than a portfolio piece — it was a real attempt to <strong>use software to solve a family's business need</strong> and prove to myself that I could take an idea all the way toward a working product.</div>
+        <div class="exp-tags"><span class="exp-tag">React</span><span class="exp-tag">Java</span><span class="exp-tag">Spring Boot</span><span class="exp-tag">REST APIs</span><span class="exp-tag">Database</span><span class="exp-tag">AWS EC2</span></div>
+        <div style="margin-top:18px"><a class="btn-primary" href="https://shivarudrasilks.com" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit ShivaRudra Silk Sarees</a></div>
       </div>
     </div>
   </div>
@@ -1306,117 +1377,83 @@ footer {
 
 <!-- ═══ PROJECTS ═══ -->
 <section id="projects">
-  <div class="section-badge fade-up"><i class="fas fa-folder-open"></i>&nbsp; Portfolio</div>
-  <h2 class="section-title fade-up">Featured <span>Projects</span></h2>
-  <p class="section-sub fade-up">Real-world applications built with purpose, precision, and passion.</p>
-
+  <div class="section-badge fade-up"><i class="fas fa-layer-group"></i>&nbsp; Selected Work</div>
+  <h2 class="section-title fade-up">Projects that <span>Tell the Story</span></h2>
+  <p class="section-sub fade-up">A mix of full-stack products, AI/ML experiments, analytics dashboards and practical utilities — built to learn, solve and ship.</p>
   <div class="project-filters fade-up">
-    <button class="filter-btn active" data-filter="all">All Projects</button>
-    <button class="filter-btn" data-filter="ai">AI / ML</button>
-    <button class="filter-btn" data-filter="java">Java</button>
-    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn active" data-filter="all">All Projects</button><button class="filter-btn" data-filter="ai">AI / ML</button><button class="filter-btn" data-filter="java">Java</button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="data">Data / BI</button>
   </div>
-
   <div class="projects-grid">
-    <!-- Project 1 -->
-    <div class="project-card" data-category="ai ml">
-      <div class="project-thumb" style="background:linear-gradient(135deg,#1a0f3c,#0f1f50)">
-        <span class="project-thumb-icon">🛰️</span>
-        <div class="project-thumb-overlay">
-          <a href="https://github.com/gattu-raghavendra/DOWNSCALING-OF-SATELLITE-BASED-AIR-QUALITY-INDEX-USING-AI-ML" target="_blank" class="thumb-btn"><i class="fab fa-github"></i> Code</a>
-          <a href="https://youtu.be/clz17kyv9O8" target="_blank" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a>
-        </div>
-      </div>
-      <div class="project-body">
-        <div class="project-title">Downscaling of Satellite-Based AQI Using AI/ML</div>
-        <div class="project-desc">Enhancing spatial resolution of satellite Air Quality Index data using advanced AI/ML models, making pollution monitoring more accurate and geographically granular.</div>
-        <div class="project-tags">
-          <span class="proj-tag tag-ai">AI/ML</span>
-          <span class="proj-tag tag-ml">Python</span>
-          <span class="proj-tag tag-ml">Remote Sensing</span>
-          <span class="proj-tag tag-ai">Deep Learning</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/gattu-raghavendra/DOWNSCALING-OF-SATELLITE-BASED-AIR-QUALITY-INDEX-USING-AI-ML" target="_blank" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://youtu.be/clz17kyv9O8" target="_blank" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Video</a>
-        </div>
-      </div>
+    <div class="project-card featured-project" data-category="java web">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#23104d,#0b2636)"><span class="thumb-mini">LIVE BUSINESS PRODUCT</span><span class="project-thumb-icon">🧵</span><span class="project-number">01</span><div class="project-thumb-overlay"><a href="https://shivarudrasilks.com" target="_blank" rel="noopener" class="thumb-btn"><i class="fas fa-globe"></i> Live Site</a><a href="https://github.com/raghavendra-54" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a></div></div>
+      <div class="project-body"><div class="project-title">ShivaRudra Silk Sarees</div><div class="project-desc">A real-world e-commerce platform independently built for a family saree business. The project connects business requirements with product browsing, administration, customer workflows and production-oriented deployment.</div><div class="project-tags"><span class="proj-tag tag-java">Java</span><span class="proj-tag tag-java">Spring Boot</span><span class="proj-tag tag-web">React</span><span class="proj-tag tag-web">REST APIs</span><span class="proj-tag tag-ai">AWS</span></div><div class="project-links"><a href="https://shivarudrasilks.com" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fas fa-globe"></i> Website</a><a href="https://github.com/raghavendra-54/ShivaRudra" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a></div></div>
     </div>
 
-    <!-- Project 2 -->
     <div class="project-card" data-category="ai ml web">
-      <div class="project-thumb" style="background:linear-gradient(135deg,#1a2a0f,#0f3020)">
-        <span class="project-thumb-icon">📏</span>
-        <div class="project-thumb-overlay">
-          <a href="https://github.com/raghavendra-54/MeasureMe-AI" target="_blank" class="thumb-btn"><i class="fab fa-github"></i> Code</a>
-          <a href="https://www.youtube.com/watch?v=hkJfhcvzlic" target="_blank" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a>
-        </div>
-      </div>
-      <div class="project-body">
-        <div class="project-title">MeasureMe-AI</div>
-        <div class="project-desc">An intelligent computer vision system that accurately estimates human body measurements from images — useful for fashion tech, fitness apps, and AR try-on solutions.</div>
-        <div class="project-tags">
-          <span class="proj-tag tag-ai">Computer Vision</span>
-          <span class="proj-tag tag-ml">OpenCV</span>
-          <span class="proj-tag tag-ml">Python</span>
-          <span class="proj-tag tag-ai">AI/ML</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/raghavendra-54/MeasureMe-AI" target="_blank" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://www.youtube.com/watch?v=hkJfhcvzlic" target="_blank" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Video</a>
-        </div>
-      </div>
+      <div class="project-thumb" style="background:linear-gradient(135deg,#102e26,#0d1f42)"><span class="thumb-mini">AI / COMPUTER VISION</span><span class="project-thumb-icon">📏</span><span class="project-number">02</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/MeasureMe-AI" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a><a href="https://www.youtube.com/watch?v=hkJfhcvzlic" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a></div></div>
+      <div class="project-body"><div class="project-title">MeasureMe AI</div><div class="project-desc">Computer-vision system that calculates 14 body measurements through webcam-based pose tracking, with voice interaction, real-time feedback and CSV export — designed for tailoring, fitness and future AR/VR use cases.</div><div class="project-tags"><span class="proj-tag tag-ai">AI/ML</span><span class="proj-tag tag-ml">MediaPipe</span><span class="proj-tag tag-ml">OpenCV</span><span class="proj-tag tag-ml">Python</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/MeasureMe-AI" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a><a href="https://www.youtube.com/watch?v=hkJfhcvzlic" target="_blank" rel="noopener" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Demo</a></div></div>
     </div>
 
-    <!-- Project 3 -->
+    <div class="project-card" data-category="java web ai">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#30104d,#171b45)"><span class="thumb-mini">FULL-STACK + AI</span><span class="project-thumb-icon">🧵</span><span class="project-number">03</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/ShivaRudra_Custom_Clothiers-App" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a><a href="https://www.youtube.com/watch?v=c5ZkK0AKm8o" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a></div></div>
+      <div class="project-body"><div class="project-title">ShivaRudra Custom Clothiers App</div><div class="project-desc">Custom-tailoring e-commerce application combining product browsing, fabric selection, personalized measurements, custom style details and order workflows with a Java/Spring Boot backend and React frontend.</div><div class="project-tags"><span class="proj-tag tag-java">Java</span><span class="proj-tag tag-java">Spring Boot</span><span class="proj-tag tag-web">React</span><span class="proj-tag tag-ai">AI Integration</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/ShivaRudra_Custom_Clothiers-App" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a><a href="https://www.youtube.com/watch?v=c5ZkK0AKm8o" target="_blank" rel="noopener" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Demo</a></div></div>
+    </div>
+
     <div class="project-card" data-category="java web">
-      <div class="project-thumb" style="background:linear-gradient(135deg,#1f1a0f,#3d2400)">
-        <span class="project-thumb-icon">💰</span>
-        <div class="project-thumb-overlay">
-          <a href="https://github.com/raghavendra-54/MyPersonal-income-expense-tracker" target="_blank" class="thumb-btn"><i class="fab fa-github"></i> Code</a>
-          <a href="https://www.youtube.com/watch?v=YgbU3Lz14IY" target="_blank" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a>
-        </div>
-      </div>
-      <div class="project-body">
-        <div class="project-title">Finance Tracker App</div>
-        <div class="project-desc">A full-stack personal finance tracker built with Java Spring Boot and React. Track income, expenses, budgets, and gain insights through interactive dashboards.</div>
-        <div class="project-tags">
-          <span class="proj-tag tag-java">Spring Boot</span>
-          <span class="proj-tag tag-web">React</span>
-          <span class="proj-tag tag-web">MySQL</span>
-          <span class="proj-tag tag-java">REST API</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/raghavendra-54/MyPersonal-income-expense-tracker" target="_blank" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://www.youtube.com/watch?v=YgbU3Lz14IY" target="_blank" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Video</a>
-        </div>
-      </div>
+      <div class="project-thumb" style="background:linear-gradient(135deg,#3b220b,#151c35)"><span class="thumb-mini">FINTECH / FULL-STACK</span><span class="project-thumb-icon">💰</span><span class="project-number">04</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/MyPersonal-income-expense-tracker" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a><a href="https://www.youtube.com/watch?v=YgbU3Lz14IY" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a></div></div>
+      <div class="project-body"><div class="project-title">Personal Finance Tracker</div><div class="project-desc">Responsive finance application for managing income and expenses with authentication, analytics, charts and yearly comparisons — built around practical personal-finance workflows.</div><div class="project-tags"><span class="proj-tag tag-java">Spring Boot</span><span class="proj-tag tag-web">JavaScript</span><span class="proj-tag tag-web">PostgreSQL</span><span class="proj-tag tag-ai">Chart.js</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/MyPersonal-income-expense-tracker" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a><a href="https://www.youtube.com/watch?v=YgbU3Lz14IY" target="_blank" rel="noopener" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Demo</a></div></div>
     </div>
 
-    <!-- Project 4 -->
-    <div class="project-card" data-category="java ai web">
-      <div class="project-thumb" style="background:linear-gradient(135deg,#1a0f3c,#300a3c)">
-        <span class="project-thumb-icon">🛒</span>
-        <div class="project-thumb-overlay">
-          <a href="https://github.com/raghavendra-54/ShivaRudra_Custom_Clothiers-App" target="_blank" class="thumb-btn"><i class="fab fa-github"></i> Code</a>
-          <a href="https://www.youtube.com/watch?v=c5ZkK0AKm8o" target="_blank" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a>
-        </div>
-      </div>
-      <div class="project-body">
-        <div class="project-title">ShivaRudra Custom Clothiers App</div>
-        <div class="project-desc">Shivarudra – Custom Clotheirs Application is a custom tailoring web application that allows users to select fabric, provide personalized body measurements, and order tailored clothing online.</div>
-        <div class="project-tags">
-          <span class="proj-tag tag-java">Java</span>
-          <span class="proj-tag tag-web">Spring Boot</span>
-          <span class="proj-tag tag-ai">React.js</span>
-          <span class="proj-tag tag-web">Full-Stack</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/raghavendra-54/ShivaRudra_Custom_Clothiers-App" target="_blank" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://www.youtube.com/watch?v=c5ZkK0AKm8o" target="_blank" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Video</a>
-        </div>
-      </div>
+    <div class="project-card" data-category="ai ml">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#132a43,#25133b)"><span class="thumb-mini">AI / ML</span><span class="project-thumb-icon">🛰️</span><span class="project-number">05</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/DownScaling-of-Satellite-Based-on-Air-Quality-Map-Using-AI-ML" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a><a href="https://youtu.be/clz17kyv9O8" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-youtube"></i> Demo</a></div></div>
+      <div class="project-body"><div class="project-title">Downscaling of Satellite-Based Air Quality Map Using AI/ML</div><div class="project-desc">AI/ML-based air-quality analysis project using pollutant and meteorological data to classify AQI categories, compare multiple models and explore improved forecasting/downscaling approaches.</div><div class="project-tags"><span class="proj-tag tag-ai">AI/ML</span><span class="proj-tag tag-ml">Python</span><span class="proj-tag tag-ml">Random Forest</span><span class="proj-tag tag-ai">Data Science</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/DownScaling-of-Satellite-Based-on-Air-Quality-Map-Using-AI-ML" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a><a href="https://youtu.be/clz17kyv9O8" target="_blank" rel="noopener" class="proj-link proj-link-yt"><i class="fab fa-youtube"></i> Demo</a></div></div>
     </div>
+
+    <div class="project-card" data-category="data">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#102f38,#18234c)"><span class="thumb-mini">POWER BI</span><span class="project-thumb-icon">🎯</span><span class="project-number">06</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/Customer-Segmentation-Targeting-Strategy" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a></div></div>
+      <div class="project-body"><div class="project-title">Customer Segmentation & Targeting Strategy — Power BI</div><div class="project-desc">Business analytics dashboard that segments customers by sales contribution and profitability, identifies high-value groups and translates the findings into targeted marketing recommendations.</div><div class="project-tags"><span class="proj-tag tag-ai">Power BI</span><span class="proj-tag tag-ml">DAX</span><span class="proj-tag tag-web">Power Query</span><span class="proj-tag tag-ml">Business Analytics</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/Customer-Segmentation-Targeting-Strategy" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a></div></div>
+    </div>
+
+    <div class="project-card" data-category="data">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#24300f,#0d2e36)"><span class="thumb-mini">POWER BI</span><span class="project-thumb-icon">📊</span><span class="project-number">07</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/Sales-DashboardPowerBI" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a></div></div>
+      <div class="project-body"><div class="project-title">Sales & Revenue Performance Dashboard — Power BI</div><div class="project-desc">Interactive sales dashboard analyzing revenue, profit, trends, regions, categories and shipping performance to support practical business decision-making.</div><div class="project-tags"><span class="proj-tag tag-ai">Power BI</span><span class="proj-tag tag-ml">DAX</span><span class="proj-tag tag-web">Power Query</span><span class="proj-tag tag-ml">Business Insights</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/Sales-DashboardPowerBI" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a></div></div>
+    </div>
+
+    <div class="project-card" data-category="web">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#3c1117,#18213e)"><span class="thumb-mini">PYTHON UTILITY</span><span class="project-thumb-icon">🔐</span><span class="project-number">08</span><div class="project-thumb-overlay"><a href="https://github.com/raghavendra-54/captchagenerate" target="_blank" rel="noopener" class="thumb-btn"><i class="fab fa-github"></i> Code</a></div></div>
+      <div class="project-body"><div class="project-title">Captcha Generate & Validation</div><div class="project-desc">A lightweight Python utility demonstrating random CAPTCHA generation and validation — a focused project for understanding challenge-response verification logic.</div><div class="project-tags"><span class="proj-tag tag-ml">Python</span><span class="proj-tag tag-web">Validation</span><span class="proj-tag tag-java">Logic</span></div><div class="project-links"><a href="https://github.com/raghavendra-54/captchagenerate" target="_blank" rel="noopener" class="proj-link proj-link-gh"><i class="fab fa-github"></i> GitHub</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTENT CREATOR ═══ -->
+<section id="creator" class="content-section">
+  <div class="orb-purple bg-orb" style="width:460px;height:460px;top:-160px;right:-120px;"></div>
+  <div class="section-badge fade-up"><i class="fas fa-broadcast-tower"></i>&nbsp; Learn • Build • Share</div>
+  <h2 class="section-title fade-up">Beyond Code, I <span>Share Knowledge</span></h2>
+  <p class="section-sub fade-up">I also create coding and knowledge content — turning the things I learn into simple, practical resources that other students and developers can use.</p>
+  <div class="creator-grid">
+    <article class="creator-card fade-up"><div class="creator-icon"><i class="fab fa-youtube"></i></div><h3>YouTube — Coding Series</h3><p>Programming tutorials, Java fundamentals, project walkthroughs and practical development content designed to help learners understand by seeing concepts implemented.</p><div class="creator-meta"><span>Java</span><span>Programming</span><span>Projects</span><span>Learning</span></div><div class="creator-actions"><a href="https://youtube.com/@knowledgetransfer-bygattu?si=Gp5gQcGGTKC5i5Wp" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Watch a Coding Videos/reels</a><a href="https://youtube.com/@knowledgetransfer-bygattu?si=Gp5gQcGGTKC5i5Wp" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Get Knowledge</a></div></article>
+    <article class="creator-card fade-up"><div class="creator-icon"><i class="fab fa-instagram"></i></div><h3>Instagram — Coding & Knowledge</h3><p>Short-form coding explanations, programming concepts, developer lessons and learning-in-public content — built to make technical topics easier to consume and remember.</p><div class="creator-meta"><span>Coding</span><span>Knowledge</span><span>Developer Journey</span><span>Short Content</span></div><div class="creator-actions"><a href="https://www.instagram.com/kt_knowledge_transfer?igsi=aHRrcWl3ZnRnZnEx"><i class="fab fa-instagram"></i> Follow & Connect</a><a href="https://www.instagram.com/kt_knowledge_transfer?igsi=aHRrcWl3ZnRnZnEx"><i class="fas fa-code"></i> Explore the Work</a></div></article>
+  </div>
+</section>
+
+<!-- ═══ FEATURE SCOPE / VISION ═══ -->
+<section id="vision" class="content-section" style="background:var(--bg-secondary)">
+  <div class="orb-blue bg-orb" style="width:500px;height:500px;bottom:-180px;left:-140px;"></div>
+  <div class="section-badge fade-up"><i class="fas fa-compass"></i>&nbsp; Feature Scope • Future Vision</div>
+  <h2 class="section-title fade-up">I'm Not Just Planning a Career.<br/><span>I'm Planning What to Build.</span></h2>
+  <p class="section-sub fade-up">The long-term vision is to connect software, business, education and entrepreneurship into one ecosystem — starting small, proving the model, and scaling what works.</p>
+  <div class="vision-shell">
+    <div class="vision-grid">
+      <article class="vision-step fade-up"><div class="vision-no">01 / BUILD</div><h3>Business Entrepreneur</h3><p>Create and grow technology-driven businesses by identifying real problems, validating ideas and turning solutions into sustainable products.</p></article>
+      <article class="vision-step fade-up"><div class="vision-no">02 / SERVE</div><h3>Freelance E-Commerce for Small Business</h3><p>Build practical, affordable and production-ready digital storefronts for local shops, family businesses and emerging entrepreneurs.</p></article>
+      <article class="vision-step fade-up"><div class="vision-no">03 / TEACH</div><h3>Learn → Build → Earn</h3><p>Launch unique online learning paths for students covering frontend, backend, databases, project management and business — with a focus on building real projects and creating earning opportunities.</p></article>
+      <article class="vision-step fade-up"><div class="vision-no">04 / SCALE</div><h3>Production-Scale E-Commerce</h3><p>Grow from individual business applications toward a larger e-commerce venture built for real customers, real operations and real scale.</p></article>
+      <article class="vision-step fade-up"><div class="vision-no">05 / SOLVE</div><h3>End-to-End Software Solutions</h3><p>Build an independent software-solutions business covering the journey from business setup and compliance needs to software, deployment and digital growth.</p></article>
+    </div>
+    <div class="vision-flow"><span>IDEA</span><i class="fas fa-arrow-right"></i><span>BUSINESS</span><i class="fas fa-arrow-right"></i><span>PRODUCT</span><i class="fas fa-arrow-right"></i><span>SOFTWARE</span><i class="fas fa-arrow-right"></i><span>DEPLOY</span><i class="fas fa-arrow-right"></i><span>GROW</span></div>
+    <div class="vision-quote">The goal is simple: <strong>learn deeply, build independently, create real value, and help others do the same.</strong></div>
   </div>
 </section>
 
@@ -1500,26 +1537,26 @@ footer {
           <div class="cd-icon"><i class="fas fa-phone"></i></div>
           <div>
             <div class="cd-label">Phone Number</div>
-            <div class="cd-value"><a href="tel:+919347889129">+91 93478 89129</a></div>
+            <div class="cd-value"><a href="tel:+91-8297262829">+91 8297262829</a></div>
           </div>
         </div>
         <div class="contact-detail">
           <div class="cd-icon"><i class="fas fa-map-marker-alt"></i></div>
           <div>
             <div class="cd-label">Location</div>
-            <div class="cd-value">AndhraPradesh, India</div>
+            <div class="cd-value">Dharmavaram, Silk City of AndhraPradesh, India</div>
           </div>
         </div>
         <div class="contact-detail" style="border:none;padding-bottom:0">
           <div class="cd-icon" style="background:rgba(16,185,129,0.1);border-color:rgba(16,185,129,0.2);color:var(--green)"><i class="fas fa-circle"></i></div>
           <div>
             <div class="cd-label">Status</div>
-            <div class="cd-value" style="color:var(--green)">Open to Opportunities</div>
+            <div class="cd-value" style="color:var(--green)">Currently Working(Softaware Employee)</div>
           </div>
         </div>
       </div>
       <div class="contact-social-row" style="margin-top:20px">
-        <a href="https://github.com/gattu-raghavendra" target="_blank" class="contact-soc">
+        <a href="https://github.com/raghavendra-54" target="_blank" class="contact-soc">
           <i class="fab fa-github"></i> GitHub
         </a>
         <a href="https://linkedin.com/in/raghavendra-gattu-2a270929a" target="_blank" class="contact-soc">
@@ -1561,8 +1598,8 @@ footer {
 <footer>
   <div class="footer-name">Raghavendra Gattu</div>
   <p class="footer-copy">
-    &copy; 2025 — Built with <span class="footer-heart">♥</span> and lots of ☕
-    &nbsp;|&nbsp; Java Full-Stack Developer &amp; AI/ML Explorer
+    &copy; 2026 — Built with <span class="footer-heart">♥</span> and lots of ☕
+    &nbsp;|&nbsp; Software Developer  &amp; Business Entrepreneur
   </p>
 </footer>
 
@@ -1604,6 +1641,16 @@ const iv = setInterval(() => {
     }, 300);
   }
 }, 80);
+
+/* ─── Intro Video ─── */
+const introVideo = document.getElementById('intro-video');
+if (introVideo) {
+  introVideo.play().catch(() => {});
+  introVideo.addEventListener('error', () => {
+    const layer = document.querySelector('.hero-video-layer');
+    if (layer) layer.classList.add('video-missing');
+  });
+}
 
 /* ─── Custom Cursor ─── */
 const dot = document.getElementById('cursor-dot');
@@ -1648,11 +1695,11 @@ window.addEventListener('scroll', updateNav, {passive: true});
 
 /* ─── Typed Text ─── */
 const phrases = [
-  'Java Full-Stack Dev',
+  'Software Developer',
+  'Java Full-Stack Builder',
   'AI/ML Explorer',
-  'Problem Solver',
-  'Spring Boot Dev',
-  'CS Graduate'
+  'Freelancer & Product Builder',
+  'Future Entrepreneur'
 ];
 let pIdx = 0, cIdx = 0, typing = true;
 const typedEl = document.getElementById('typed-text');
